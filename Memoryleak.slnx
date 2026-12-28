@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Memoryleak/Memoryleak.vcxproj" Id="49d44870-cbfd-4ec9-b925-80f6129258bb" />
+</Solution>
